@@ -1,0 +1,61 @@
+
+
+h1{
+    color: #FFC0CB;
+    text-align:  center;
+    font-family: calibri;
+    margin-top: 20px;
+}
+p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+body {
+    background: rgba(171, 162, 140, 0.534) !important;
+}
+#Halls{
+color: #FFC0CB;
+text-align: center;
+}
+header {
+           
+    background-image: url("../image/183430.jpg");
+    background-size: cover;
+   background-position: center;
+   min-height: 400px;
+}
+
+
+
+header h1 {
+    font-size: 3.5rem;
+    color:rgb(149, 62, 91);
+}
+header p {
+    font-size: 2.0rem;
+    color: rgb(149, 62, 91);
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    margin: 20px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(29, 108, 255);
+}
+footer{
+    background-color: grey;
+    color: black;
+    padding: 20px 60px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+
